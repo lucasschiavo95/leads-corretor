@@ -1,0 +1,14 @@
+From: "Outro Portal" <leads@avisos.outro-portal.com.br>
+To: corretor@example.com
+Subject: =?utf-8?q?Interesse_em_casa_na_Tijuca?=
+Message-ID: <demo-2@outro-portal.com.br>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html><head><title>x</title><style>td{color:red}</style></head><body><h2>Alguém gostou do seu imóvel</h2>
+<table><tr><td>Nome:</td><td>João Exemplo</td></tr>
+<tr><td>Anúncio:</td><td>Casa 3 quartos na Tijuca</td></tr>
+<tr><td>Ref.:</td><td>CA-88</td></tr>
+<tr><td>Mensagem:</td><td>Ainda está disponível?</td></tr></table>
+<a href="tel:+5521999990002">Ligar para o cliente</a></body></html>

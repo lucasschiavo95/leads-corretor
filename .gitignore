@@ -1,0 +1,6 @@
+.env
+*.db
+*.db-*
+imoveis.csv
+.venv/
+__pycache__/
