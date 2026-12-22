@@ -86,3 +86,7 @@ guarde os dados por 30 dias. Combine isso com o corretor, que responde pelos dad
 ```bash
 python -m unittest
 ```
+
+## Licença
+
+[MIT](LICENSE)
